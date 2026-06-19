@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools>=61.0.0", "wheel", "Cython"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mc-launcher"
+version = "0.1.0"
+dependencies = [
+    "minecraft-launcher-lib"
+]

@@ -12,11 +12,11 @@ Um launcher de Minecraft multi-instância feito em Python.
 3. Ative o ambiente virtaul:
     ```bash 
      .venv\Scripts\Activate.ps1 #windows (powershell)
-     source .venv/bin/activate #linux mac
+     source .venv/bin/activate #linux mac (bash)
     ```
 4. Instale as dependências necessárias:
     ```bash 
-     pip install -r requirements.txt
+     pip install .
     ```
 5. Rode o launcher
     ```bash
